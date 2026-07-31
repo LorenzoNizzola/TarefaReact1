@@ -1,38 +1,89 @@
-.App {
-  text-align: center;
+*
+{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+:root 
+{
+  --bg-color: #eddada;
+  --card-bg: #f7f1f1;
+  --card-border: #bebaba;
+  --text-muted: rgba(0, 0, 0, 0.45);
+  --display-bg: #111827;
+  --btn-bg: #1f2937;
+  --btn-hover: #374151;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
+body 
+{
   min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--bg-color);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  padding: 1.5rem;
+}
+
+.container 
+{
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  gap: 1.25rem;
+  width: min(100%, 420px);
+  padding: 2rem 1.5rem;
+  border: 3px solid var(--card-border);
+  border-radius: 16px;
+  background-color: var(--card-bg);
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05);
 }
 
-.App-link {
-  color: #61dafb;
+h1 
+{
+  font-size: clamp(1.25rem, 4vw, 1.75rem);
+  color: var(--text-muted);
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+p 
+{
+  border: 2px solid #908e8e;
+  border-radius: 12px;
+  background-color: var(--display-bg);
+  color: #ffffff;
+  font-size: clamp(3rem, 12vw, 6rem);
+  font-weight: bold;
+  padding: 1rem 2rem;
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+}
+
+button 
+{
+  padding: 0.75rem 1.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: var(--btn-bg);
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover 
+{
+  background-color: var(--btn-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active 
+{
+  transform: translateY(0);
 }
